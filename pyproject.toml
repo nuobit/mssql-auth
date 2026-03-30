@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mssql-auth"
+dynamic = ["version"]
+description = "Minimal CLI proxy and library for MSSQL queries — injects credentials transparently"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+readme = "README.md"
+dependencies = [
+    "pymssql",
+]
+
+[project.scripts]
+mssql-auth = "mssql_auth.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = {attr = "mssql_auth.__version__"}
