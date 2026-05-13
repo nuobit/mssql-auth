@@ -7,7 +7,7 @@ name = "mssql-auth"
 dynamic = ["version"]
 description = "Minimal CLI proxy and library for MSSQL queries — injects credentials transparently"
 requires-python = ">=3.8"
-license = {text = "MIT"}
+license = "Apache-2.0"
 readme = "README.md"
 dependencies = [
     "pymssql",
